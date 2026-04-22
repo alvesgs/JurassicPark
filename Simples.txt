@@ -1,0 +1,14 @@
+Este projeto é um jogo divertido inspirado no "Dino Runner", 
+aquele joguinho que aparece quando você fica sem internet no navegador do computador. 
+Aqui, a gente recriou isso para um aparelho chamado Arduino, que é como um computadorzinho pequeno.
+
+Imagine uma telinha bem simples, tipo uma calculadora antiga, onde aparece um dinossauro correndo sem parar. 
+O dinossauro encontra obstáculos, como plantas espinhosas no chão ou passarinhos voando. 
+Você controla o dinossauro com um controle remoto (aquele que funciona com infravermelho, como os de TV) 
+para fazer ele pular por cima dos obstáculos ou se abaixar para passar por baixo dos passarinhos.
+
+O jogo começa devagar, mas fica mais rápido conforme você vai pontuando, tornando tudo mais emocionante. 
+Se o dinossauro bater em algo, o jogo para e mostra sua pontuação, depois recomeça automaticamente.
+
+É uma brincadeira simples e criativa, perfeita para quem gosta de jogos antigos e quer aprender um pouco sobre eletrônica de forma divertida, 
+sem precisar de um computador grande ou internet. Você monta tudo com peças fáceis de encontrar e joga em qualquer lugar!
